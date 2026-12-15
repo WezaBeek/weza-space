@@ -1,7 +1,7 @@
 /**
  * Weza Mom - Professional Optimized Script
  * Version: 1.0.0
- * Author: Weza.Space
+ * Author: Weza.Store
  */
 
 document.addEventListener('DOMContentLoaded', () => {
